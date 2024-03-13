@@ -4,4 +4,6 @@ added SECRET SCANNING 70000 secret
 
 added ghp 76LjouqyiJCaF8rmWxiJ7l9im5DjP72o3s91 in edit message
 
-adding http://stevie-test-leak:password@github.com to edit message, trying again with right password, trying again because safari doesn't save the password right away 🤦 
+adding http://stevie-test-leak:password@github.com to edit message, trying again with right password, trying again because safari doesn't save the password right away 🤦
+
+added stevie-test-leak and password as git config user.name and email
