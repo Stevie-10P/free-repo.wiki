@@ -3,3 +3,5 @@ test
 added SECRET SCANNING 70000 secret
 
 added ghp 76LjouqyiJCaF8rmWxiJ7l9im5DjP72o3s91 in edit message
+
+adding http://stevie-test-leak:password@github.com to edit message
