@@ -9,3 +9,5 @@ adding http://stevie-test-leak:password@github.com to edit message, trying again
 added stevie-test-leak and password as git config user.name and email
 
 added ghp 2XSDfSk2AEC6wAToVZWe3hFV7i95RG2HmAQ6 in git config email
+
+added 70000 ss secret as git config email
