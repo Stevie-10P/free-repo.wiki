@@ -13,3 +13,5 @@ added ghp 2XSDfSk2AEC6wAToVZWe3hFV7i95RG2HmAQ6 in git config email
 added 70000 ss secret as git config email
 
 added ghp lmjTruw9YhGS1ggyvc8hYarSqfjr6q16fkmE in git config email
+
+added stevie-test-leak and `bawsic-keXmi3-regcod` password in git config
