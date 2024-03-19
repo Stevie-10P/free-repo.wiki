@@ -16,3 +16,4 @@ added ghp lmjTruw9YhGS1ggyvc8hYarSqfjr6q16fkmE in git config email
 
 added stevie-test-leak and `bawsic-keXmi3-regcod` password in git config
 
+added new password

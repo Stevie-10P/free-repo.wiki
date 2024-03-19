@@ -28,3 +28,5 @@ xWYokAZprtz3EiviRsmrAAAADXRlc3RAbWFpbC5jb20=
 http://stevie-test-leak:nisviC-mamqyb-tucna3@github.com/
 
 ghs_2rrRsfMVpxzQBP808Ai2ZGyaGQB2DQ2uwabK
+
+adding ghs fvxi5jpZuFcwAPE9luhPSIHbSafgCQ4AT7Pk as git config user.email
