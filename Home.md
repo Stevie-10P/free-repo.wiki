@@ -35,3 +35,12 @@ ghs_2rrRsfMVpxzQBP808Ai2ZGyaGQB2DQ2uwabK
 adding ghs fvxi5jpZuFcwAPE9luhPSIHbSafgCQ4AT7Pk as git config user.email
 
 http://stevie-test-leak:not-real-password@github.com/
+
+
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACCgyb1ay/mc1JbwhynX3uYwSYSLRxp3s+ZLWn/slyYzRQAAAJiTRl5Wk0Ze
+VgAAAAtzc2gtZWQyNTUxOQAAACCgyb1ay/mc1JbwhynX3uYwSYSLRxp3s+ZLWn/slyYzRQ
+AAAEBz3p2lilXtDYxRPypltegjnv5Xd9GH6QeV8xP9aybDtaDJvVrL+ZzUlvCHKdfe5jBJ
+hItHGnez5ktaf+yXJjNFAAAADnRlc3RAZW1haWwuY29tAQIDBAUGBw==
+-----END OPENSSH PRIVATE KEY-----
