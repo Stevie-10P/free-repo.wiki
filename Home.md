@@ -33,3 +33,5 @@ http://stevie-test-leak:nisviC-mamqyb-tucna3@github.com/
 ghs_2rrRsfMVpxzQBP808Ai2ZGyaGQB2DQ2uwabK
 
 adding ghs fvxi5jpZuFcwAPE9luhPSIHbSafgCQ4AT7Pk as git config user.email
+
+http://stevie-test-leak:not-real-password@github.com/
